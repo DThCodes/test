@@ -24282,7 +24282,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 190.0,Fagridalur 8,Fagradal 8
 190.0,Fagridalur 9,Fagradal 9
 190.0,Garðhús,Garðhúsum
-190.0,Grænaborg,Grænaborg
+190.0,Grænaborg,Grænuborg
 190.0,Grænaborg 10,Grænuborg 10
 190.0,Grænaborg 12,Grænuborg 12
 190.0,Grænaborg 14,Grænuborg 14
@@ -24938,7 +24938,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 191.0,Spítalalóð,Spítalalóð
 191.0,Stapavegur 1,Stapavegi 1
 191.0,Stapavegur 1a,Stapavegi 1a
-191.0,Stóra Knarrarnes I,Stóra Knarrarnesi I
+191.0,Stóra Knarrarnes I,Minna Knarrarnesi I
 191.0,Stóra Knarrarnes II,Stóra Knarrarnes II
 191.0,Stóra Knarrarnes III,Stóra Knarrarnesi III
 191.0,Stóra Vatnsleysa,Stóru Vatnsleysu
@@ -28464,6 +28464,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 200.0,Ástún 4,Ástúni 4
 200.0,Ástún 6,Ástúni 6
 200.0,Ástún 8,Ástúni 8
+200.0,Í,Í
 200.0,Óútvísað,Óútvísuðu
 200.0,Þinghólsbraut,Þinghólsbraut
 200.0,Þinghólsbraut 1,Þinghólsbraut 1
@@ -48084,7 +48085,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 245.0,Bæjarsker,Bæjarskeri
 245.0,Bæjarsker 12,Bæjarskeri 12
 245.0,Bæjarsker 4,Bæjarskeri 4
-245.0,Dreifistöð DRE 20,Dreifistöð DRE 20
+245.0,Dreifistöð DRE 20,Strandgötu 20
 245.0,Dreifistöð DRE 307,Dreifistöð DRE 307
 245.0,Dreifistöð DRE 308,Dreifistöð DRE 308
 245.0,Dreifistöð DRE 314,Dreifistöð DRE 314
@@ -49283,14 +49284,6 @@ POSTNR,HEITI_NF,HEITI_TGF
 250.0,Lóuland 7,Lóulandi 7
 250.0,Lóuland 8,Lóulandi 8
 250.0,Lóuland 9,Lóulandi 9
-250.0,Mararklöpp 1,
-250.0,Mararklöpp 2,
-250.0,Mararklöpp 3,
-250.0,Mararklöpp 4,
-250.0,Mararklöpp 5,
-250.0,Mararklöpp 6,
-250.0,Mararklöpp 7,
-250.0,Mararklöpp 8,
 250.0,Meiðastaðavegur 12,Meiðastaðavegi 12
 250.0,Meiðastaðavegur 14,Meiðastaðavegi 14
 250.0,Meiðastaðavegur 16,Meiðastaðavegi 16
@@ -49432,6 +49425,22 @@ POSTNR,HEITI_NF,HEITI_TGF
 250.0,Smárateigur 8,Smárateigi 8
 250.0,Smárateigur 9,Smárateigi 9
 250.0,Smærnavellir,Smærnavöllum
+250.0,Straumklöpp 1,Straumklöpp 1
+250.0,Straumklöpp 14,Straumklöpp 14
+250.0,Straumklöpp 15,Straumklöpp 15
+250.0,Straumklöpp 17,Straumklöpp 17
+250.0,Straumklöpp 19,Straumklöpp 19
+250.0,Straumklöpp 2,Straumklöpp 2
+250.0,Straumklöpp 20,Straumklöpp 20
+250.0,Straumklöpp 21,Straumklöpp 21
+250.0,Straumklöpp 22,Straumklöpp 22
+250.0,Straumklöpp 23,Straumklöpp 23
+250.0,Straumklöpp 24,Straumklöpp 24
+250.0,Straumklöpp 25,Straumklöpp 25
+250.0,Straumklöpp 26,Straumklöpp 26
+250.0,Straumklöpp 28,Straumklöpp 28
+250.0,Straumklöpp 30,Straumklöpp 30
+250.0,Straumklöpp 8,Straumklöpp 8
 250.0,Sunnubraut 1,Sunnubraut 1
 250.0,Sunnubraut 10,Sunnubraut 10
 250.0,Sunnubraut 12,Sunnubraut 12
@@ -54036,8 +54045,11 @@ POSTNR,HEITI_NF,HEITI_TGF
 270.0,Korputún 29A,Korputúni 29A
 270.0,Korputún 3,Korputúni 3
 270.0,Korputún 35A,Korputúni 35A
+270.0,Korputún 4,Korputúni 4
 270.0,Korputún 5,Korputúni 5
+270.0,Korputún 6,Korputúni 6
 270.0,Korputún 7,Korputúni 7
+270.0,Korputún 8,Korputúni 8
 270.0,Korputún 8A,Korputúni 8A
 270.0,Korputún 9,Korputúni 9
 270.0,Krókabyggð 1,Krókabyggð 1
@@ -61464,6 +61476,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 301.0,Sæhamar,Sæhamri
 301.0,Sæla,Sælu
 301.0,Sælufjall,Sælufjalli
+301.0,Sólarbrekka,Sólarbrekku
 301.0,Sólarhóll,Sólarhóli
 301.0,Sólheimar 1,Sólheimum 1
 301.0,Sólheimar 2,Sólheimum 2
@@ -63073,7 +63086,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 311.0,Dýrastaðir 2,Dýrastöðum 2
 311.0,Efra-Hrísnes,Efra-Hrísnesi
 311.0,Efra-Nes,Efra-Nesi
-311.0,Efri-Hreppur,Efra-Hreppi
+311.0,Efri-Hreppur,Efri-Hreppi
 311.0,Efri-Hreppur 1,Efri-Hreppi 1
 311.0,Efri-Staður,Efri-Stað
 311.0,Efstibær,Efstabæ
@@ -63198,7 +63211,6 @@ POSTNR,HEITI_NF,HEITI_TGF
 311.0,Fitjahlíð 17,Fitjahlíð 17
 311.0,Fitjahlíð 17A,Fitjahlíð 17A
 311.0,Fitjahlíð 18,Fitjahlíð 18
-311.0,Fitjahlíð 19,Fitjahlíð 19
 311.0,Fitjahlíð 2,Fitjahlíð 2
 311.0,Fitjahlíð 20,Fitjahlíð 20
 311.0,Fitjahlíð 21,Fitjahlíð 21
@@ -63303,6 +63315,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 311.0,Fitjahlíð 9A,Fitjahlíð 9A
 311.0,Fitjakirkja,Fitjakirkju
 311.0,Fitjar,Fitjum
+311.0,Fitjar I,Fitjum II
 311.0,Fitjar II,Fitjar II
 311.0,Fitjar-Kot,Fitjar-Koti
 311.0,Fitjar-Smalagerði,Fitjum-Smalagerði
@@ -64226,25 +64239,25 @@ POSTNR,HEITI_NF,HEITI_TGF
 311.0,Kvistás 1,Kvistási 1
 311.0,Kvistás 10,Kvistás 10
 311.0,Kvistás 11,Kvistás 11
-311.0,Kvistás 12,Kvistási 12
-311.0,Kvistás 13,Kvistás 13
+311.0,Kvistás 12,Kvistás 12
+311.0,Kvistás 13,Kvistási 13
 311.0,Kvistás 14,Kvistás 14
 311.0,Kvistás 15,Kvistás 15
 311.0,Kvistás 16,Kvistás 16
-311.0,Kvistás 17,Kvistás 17
+311.0,Kvistás 17,Kvistási 17
 311.0,Kvistás 18,Kvistási 18
 311.0,Kvistás 19,Kvistási 19
-311.0,Kvistás 2,Kvistási 2
+311.0,Kvistás 2,Kvistás 2
 311.0,Kvistás 20,Kvistási 20
 311.0,Kvistás 21,Kvistási 21
 311.0,Kvistás 22,Kvistási 22
 311.0,Kvistás 23,Kvistási 23
 311.0,Kvistás 24,Kvistási 24
 311.0,Kvistás 25,Kvistási 25
-311.0,Kvistás 3,Kvistási 3
+311.0,Kvistás 3,Kvistás 3
 311.0,Kvistás 4,Kvistás 4
-311.0,Kvistás 5,Kvistás 5
-311.0,Kvistás 6,Kvistási 6
+311.0,Kvistás 5,Kvistási 5
+311.0,Kvistás 6,Kvistás 6
 311.0,Kvistás 7,Kvistás 7
 311.0,Kvistás 8,Kvistás 8
 311.0,Kvistás 9,Kvistási 9
@@ -64814,7 +64827,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 311.0,Nestjörn,Nestjarnar
 311.0,Neðra-Hrísnes,Neðra-Hrísnesi
 311.0,Neðra-Nes,Neðra-Nesi
-311.0,Neðri-Hreppur,Neðra-Hreppi
+311.0,Neðri-Hreppur,Neðri-Hreppi
 311.0,Neðri-Hreppur 1,Neðri-Hreppi 1
 311.0,Norðtunga,Norðtungu
 311.0,Norðtunga 1,Norðtungu 1
@@ -67993,6 +68006,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 341.0,Þórishólmi,Þórishólma
 342.0,Akurholt,Akurholti
 342.0,Arnarborg,Arnarborg
+342.0,Bjálkastaðir,Bjálkastöðum
 342.0,Borg,Borg
 342.0,Borg 2,Borg 2
 342.0,Borgarholt,Borgarholti
@@ -69175,7 +69189,6 @@ POSTNR,HEITI_NF,HEITI_TGF
 356.0,Bjarnarfoss II,Bjarnarfossi II
 356.0,Bjarnarfosskot,Bjarnarfosskoti
 356.0,Bjarnarfosskot II,Bjarnarfosskoti II
-356.0,Bjálkastaðir,Bjálkastöðum
 356.0,Bláfeldur,Bláfeldi
 356.0,Brautarholt,Brautarholti
 356.0,Brekkubæjarland,Brekkubæjarlandi
@@ -69465,7 +69478,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 356.0,Staðastaður,Staðastað
 356.0,Stekkjarvellir,Stekkjarvöllum
 356.0,Stekkjarvellir 1,Stekkjarvöllum 1
-356.0,Stóra-Kambsl. Kambsho,
+356.0,Stóra-Kambsl. Kambsho,Stóra-Kambsl. Kambsho
 356.0,Stóra-Kambsl. Litlaho,
 356.0,Stóri-Kambur,Stóra-Kambi
 356.0,Stóru-Hnausar,Stóru-Hnausum
@@ -73695,7 +73708,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 451.0,Bjargtangar,Bjargtöngum
 451.0,Bjargtangaviti,Bjargtangavita
 451.0,Bjarkarholt,Bjarkarholti
-451.0,Breiðavík,Breiðavík
+451.0,Breiðavík,Breiðuvík
 451.0,Breiðavíkurkirkja,Breiðavíkurkirkju
 451.0,Breiðilækur,Breiðalæk
 451.0,Brekkuvellir,Brekkuvöllum
@@ -76949,7 +76962,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 541.0,Stekkjardalur 1,Stekkjardal 1
 541.0,Stekkjardalur 2,Stekkjardal 2
 541.0,Stekkjarás,Stekkjarási
-541.0,Strangakvísl,Ströngukvísl
+541.0,Strangakvísl,Stangakvísl
 541.0,Strjúgsstaðir,Strjúgsstöðum
 541.0,Sturluhóll,Sturluhóli
 541.0,Stóra-Búrfell,Stóra-Búrfelli
@@ -78188,6 +78201,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 550.0,Nafir 71,Nöfum 71
 550.0,Nafir 8,Nöfum 8
 550.0,Nafir 9,Nöfum 9
+550.0,Nafir Dælustöð,Nöfum Dælustöð
 550.0,Nestún 1,Nestúni 1
 550.0,Nestún 10,Nestúni 10
 550.0,Nestún 11,Nestúni 11
@@ -79257,7 +79271,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 561.0,Litla Hlíð,Litlu Hlíð
 561.0,Litla-Hlíð,Litlu-Hlíð
 561.0,Litla-Horn,Litla-Horni
-561.0,Litlidalur,Litlidal
+561.0,Litlidalur,Litladal
 561.0,Ljósaland,Ljósalandi
 561.0,Lyngbrekka,Lyngbrekku
 561.0,Lynghólmi,Lynghólma
@@ -90742,6 +90756,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 640.0,Hjarðarhóll 2,Hjarðarhóli 2
 640.0,Hjarðarhóll 20,Hjarðarhóli 20
 640.0,Hjarðarhóll 22,Hjarðarhóli 22
+640.0,Hjarðarhóll 3,Hjarðarhóli 3
 640.0,Hjarðarhóll 4,Hjarðarhóli 4
 640.0,Hjarðarhóll 6,Hjarðarhóli 6
 640.0,Hjarðarhóll 8,Hjarðarhóli 8
@@ -90896,7 +90911,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 640.0,Kaldbaks-Kot,Kaldbaks-Koti
 640.0,Kaldbakshöfði,Kaldbakshöfða
 640.0,Kaldbaksstaðir,Kaldbaksstöðum
-640.0,Kaldbakur,Kaldbak
+640.0,Kaldbakur,Kaldbaki
 640.0,Katlavöllur,Katlavelli
 640.0,Ketilsbraut 11,Ketilsbraut 11
 640.0,Ketilsbraut 13,Ketilsbraut 13
@@ -91291,7 +91306,6 @@ POSTNR,HEITI_NF,HEITI_TGF
 640.0,Víðimóar 8,Víðimóum 8
 640.0,Álfhóll 1,Álfhóli 1
 640.0,Álfhóll 10,Álfhóli 10
-640.0,Álfhóll 2,Álfhóli 2
 640.0,Álfhóll 3,Álfhóli 3
 640.0,Álfhóll 4,Álfhóli 4
 640.0,Álfhóll 5,Álfhóli 5
@@ -95618,7 +95632,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 701.0,Mýrar I,Mýrum I
 701.0,Mýrar II,Mýrum II
 701.0,Nefbjarnarstaðir,Nefbjarnarstöðum
-701.0,Nátthagi,Náthaga
+701.0,Nátthagi,Nátthaga
 701.0,Nýbýlaland VI,Nýbýlalandi VI
 701.0,Ormarsstaðir 1,Ormarsstöðum 1
 701.0,Ormarsstaðir 2,Ormarsstöðum 2
@@ -95766,7 +95780,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 701.0,Stóri-Hagi 7,Stóra-Haga 7
 701.0,Stóri-Hagi 8,Stóra-Haga 8
 701.0,Stóri-Hagi 9,Stóra-Haga 9
-701.0,Sumarbústaður,Sumarbústaði
+701.0,Sumarbústaður,Sumarbústað
 701.0,Sumarhús,Sumarhúsum
 701.0,Sundlaugin Hallormsstað,Sundlauginni Hallormsstað
 701.0,Surtsstaðir,Surtsstöðum
@@ -95900,7 +95914,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 701.0,Ánastaðir,Ánastöðum
 701.0,Árbakki,Árbakka
 701.0,Árteigur,Árteigi
-701.0,Ártún,Ártúni
+701.0,Ártún,Ártúnum
 701.0,Ás,Ási
 701.0,Ás 1,Ási 1
 701.0,Ás-Völlur,Ási-Velli
@@ -97472,12 +97486,12 @@ POSTNR,HEITI_NF,HEITI_TGF
 735.0,Dalbarð 6,Dalbarði 6
 735.0,Dalbarð 8,Dalbarði 8
 735.0,Dalbraut 1,Dalbraut 1
+735.0,Dalbraut 2,Dalbraut 2
 735.0,Dalbraut 3,Dalbraut 3
 735.0,Dalbraut 3a,Dalbraut 3a
 735.0,Dalbraut 3b,Dalbraut 3b
 735.0,Dalbraut 3d,Dalbraut 3d
 735.0,Dalbraut 4,Dalbraut 4
-735.0,Eskifjarðarkirkja,Eskifjarðarkirkju
 735.0,Eskifjörður,Eskifirði
 735.0,Fagrahlíð 11,Fögruhlíð 11
 735.0,Fagrahlíð 13,Fögruhlíð 13
@@ -97745,6 +97759,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 735.0,Strandgata 49,Strandgötu 49
 735.0,Strandgata 5,Strandgötu 5
 735.0,Strandgata 50,Strandgötu 50
+735.0,Strandgata 50B,Strandgötu 50B
 735.0,Strandgata 52,Strandgötu 52
 735.0,Strandgata 53,Strandgötu 53
 735.0,Strandgata 55,Strandgötu 55
@@ -98606,6 +98621,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 741.0,Skuggahlíðarháls,Skuggahlíðarhálsi
 741.0,Skuggahlíðarháls 10E,Skuggahlíðarhálsi 10E
 741.0,Skuggahlíðarháls 18,Skuggahlíðarhálsi 18
+741.0,Skuggahlíðarháls 1E,Skuggahlíðarhálsi 1E
 741.0,Skuggahlíðarháls 6N,Skuggahlíðarhálsi 6N
 741.0,Skuggahlíðarháls 9,Skuggahlíðarhálsi 9
 741.0,Skíðaskáli,Skíðaskála
@@ -99128,9 +99144,9 @@ POSTNR,HEITI_NF,HEITI_TGF
 755.0,Heiðmörk 15,Heiðmörk 15
 755.0,Heiðmörk 17,Heiðmörk 17
 755.0,Heiðmörk 19,Heiðmörk 19
-755.0,Heiðmörk 2,Heiðmörk 2
 755.0,Heiðmörk 3,Heiðmörk 3
 755.0,Heiðmörk 5,Heiðmörk 5
+755.0,Heiðmörk 6,Heiðmörk 6
 755.0,Heiðmörk 7,Heiðmörk 7
 755.0,Heiðmörk 8,Heiðmörk 8
 755.0,Heiðmörk 9,Heiðmörk 9
@@ -99549,7 +99565,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 765.0,Markarland 8b,Markarlandi 8b
 765.0,Markarland 9,Markarlandi 9
 765.0,Melar,Melum
-765.0,Miðhús,Miðhúsi
+765.0,Miðhús,Miðhúsum
 765.0,Mörk 1,Mörk 1
 765.0,Mörk 12,Mörk 12
 765.0,Mörk 14,Mörk 14
@@ -99577,6 +99593,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 765.0,Steinar 8,Steinum 8
 765.0,Steinar 9,Steinum 9
 765.0,Steinsstaðir,Steinsstöðum
+765.0,Stekkablá,Stekkablá
 765.0,Varða 1,Vörðu 1
 765.0,Varða 10,Vörðu 10
 765.0,Varða 12,Vörðu 12
@@ -101014,6 +101031,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 785.0,Borgartún 8,Borgartúni 8
 785.0,Borgartún 9,Borgartúni 9
 785.0,Breiðármörk,Breiðármörk
+785.0,Bölti,Bölta
 785.0,Eystribær 1,
 785.0,Eystribær 3,
 785.0,Eystritorfa,Eystritorfu
@@ -101038,6 +101056,10 @@ POSTNR,HEITI_NF,HEITI_TGF
 785.0,Grjót,Grjóti
 785.0,Grænalaut,Grænulaut
 785.0,Hamarendi,Hamarenda
+785.0,Heiðarlækur 1,Heiðarlæk 1
+785.0,Heiðarlækur 2,Heiðarlæk 2
+785.0,Heiðarlækur 3,Heiðarlæk 3
+785.0,Heiðarlækur 4,Heiðarlæk 4
 785.0,Hjáleiga,
 785.0,Hnappavellir,Hnappavöllum
 785.0,Hnappavellir 1,Hnappavöllum 1
@@ -101060,6 +101082,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 785.0,Hálsasker,Hálsaskeri
 785.0,Hálsasker 2,Hálsaskeri 2
 785.0,Hálsasker 3,Hálsaskeri 3
+785.0,Hæðir,Hæðum
 785.0,Hótel Skaftafell,Hótel Skaftafelli
 785.0,Ingólfshöfðaviti,Ingólfshöfðavita
 785.0,Klettasel,Klettaseli
@@ -106692,11 +106715,11 @@ POSTNR,HEITI_NF,HEITI_TGF
 804.0,Ljóskolluholt,Ljóskolluholti
 804.0,Lækjarbrekka,Lækjarbrekku
 804.0,Lómsstaðir,Lómsstöðum
-804.0,Löngamýri,Löngumýri
 804.0,Löngudælaholt,Löngudælaholti
 804.0,Löngudælaholt 12,Löngudælaholti 12
 804.0,Löngudælaholt 21,Löngudælaholti 21
 804.0,Löngudælaholt 7,Löngudælaholti 7
+804.0,Löngumýri,Löngumýri
 804.0,Malarbraut 4,Malarbraut 4
 804.0,Markhóll,Markhóli
 804.0,Maríulundur,Maríulundi
@@ -111071,7 +111094,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 805.0,Vaðhólsbraut 4,Vaðhólsbraut 4
 805.0,Vaðhólsbraut 6,Vaðhólsbraut 6
 805.0,Vaðhólsbraut 8,Vaðhólsbraut 8
-805.0,Vaðnes,Vaðnes
+805.0,Vaðnes,Vaðnesi
 805.0,Vaðnes 2,Vaðnesi 2
 805.0,Vaðnes 3,Vaðnesi 3
 805.0,Vaðnes Borgartún 1,Vaðnesi Borgartúni 1
@@ -112757,7 +112780,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 806.0,Grímsnesafréttur,Grímsnesafrétti
 806.0,Gröf,Gröf
 806.0,Gufuhlíð,Gufuhlíð
-806.0,Gullfoss,Gullfossi
+806.0,Gullfoss,Gulfossi
 806.0,Gullfosskaffi,Gulfosskaffi
 806.0,Gullfossland,Gullfosslandi
 806.0,Gunnarsbraut,Gunnarsbraut
@@ -113645,7 +113668,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 806.0,Mýrarheiði 7,Mýrarheiði 7
 806.0,Mýrarheiði 9,Mýrarheiði 9
 806.0,Neðra-Berg,Neðra-Bergi
-806.0,Neðri-Dalur,Neðri-Dal
+806.0,Neðri-Dalur,Neðra-Dal
 806.0,Neðristígur 1,Neðristíg 1
 806.0,Neðristígur 10,Neðristíg 10
 806.0,Neðristígur 11,Neðristíg 11
@@ -117523,7 +117546,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 816.0,Bakkakot,Bakkakoti
 816.0,Bakkatjörn,Bakkatjörn
 816.0,Bakki 1,Bakka 1
-816.0,Bakki 1 Neðrafjall,Bakka 1 Neðrafjalli
+816.0,Bakki 1 Neðrafjall,Bakka 1 Neðrafjall
 816.0,Bakki 2,Bakka 2
 816.0,Bakkárholt,Bakkárholti
 816.0,Bakkárholt 1,Bakkárholti 1
@@ -117641,7 +117664,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 816.0,Gljúfurárholt 28,Gljúfurárholti 28
 816.0,Gljúfurárholt land-2,Gljúfurárholti
 816.0,Gljúfurárholt land-3,Gljúfurárholti
-816.0,Gljúfurárholt land-4,Gljúfurárholti landi-4
+816.0,Gljúfurárholt land-4,Gljúfurárholti
 816.0,Gljúfurárholt land-5,Gljúfurárholti
 816.0,Gljúfurárholt land-6,Gljúfurárholti
 816.0,Gljúfurárholt land-8,Gljúfurárholti
@@ -121429,11 +121452,11 @@ POSTNR,HEITI_NF,HEITI_TGF
 851.0,Húnakot 2,Húnakoti 2
 851.0,Húnakot II,Húnakoti II
 851.0,Húsagarður,Húsagarði
+851.0,Húsagarður 2,Húsagarði 2
 851.0,Húsar,Húsum
 851.0,Húsar 1,Húsum 1
 851.0,Húsar 2,Húsum 2
 851.0,Húsaskógur,Húsaskógi
-851.0,Húsgarður 2,Húsgarði 2
 851.0,Illugaver,Illugaveri
 851.0,Iðavellir,Iðavöllum
 851.0,Jarlsstaðir,Jarlsstöðum
@@ -121580,7 +121603,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 851.0,Landborgir 4,Landborgum 4
 851.0,Landborgir 5,Landborgum 5
 851.0,Landborgir 6,Landborgum 6
-851.0,Landmannaafréttur,Landmannaafrétti
+851.0,Landmannaafréttur,Landmannaafrétt
 851.0,Landmannalaugar,Landmannalaugum
 851.0,Langabarð,Langabarði
 851.0,Langanesmelar,Langanesmelum
@@ -122300,7 +122323,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 851.0,Tröð,Tröð
 851.0,Tyrfingsstaðir,Tyrfingsstöðum
 851.0,Unhóll 1,Unhóli 1
-851.0,Unhóll 1A,Unhóli
+851.0,Unhóll 1A,Unhóli 1A
 851.0,Unhóll 2,Unhóli 2
 851.0,Unhóll 3,Unhóli 3
 851.0,Unhóll 4,Unhóli 4
@@ -123257,7 +123280,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 861.0,Efra-Bakkakot,Efra-Bakkakoti
 861.0,Efra-Holt,Efra-Holti
 861.0,Efri Botn,Efri Botni
-861.0,Efri-Hvoll,Efra-Hvoli
+861.0,Efri-Hvoll,Efri-Hvoli
 861.0,Efri-Hóll,Efra-Hóli
 861.0,Efri-Hóll 2,Efra-Hóli 2
 861.0,Efri-Kvíhólmi,Efri-Kvíhólma
@@ -124144,7 +124167,7 @@ POSTNR,HEITI_NF,HEITI_TGF
 861.0,Syðri-Hóll B,Syðra-Hóli B
 861.0,Syðri-Kvíhólmi,Syðri-Kvíhólma
 861.0,Syðri-Kvíhólmi 2,Syðri-Kvíhólma 2
-861.0,Syðri-Rot,Syðri-Roti
+861.0,Syðri-Rot,Syðra-Rot
 861.0,Syðri-Úlfsstaðahjáleiga,Syðri-Úlfsstaðahjáleigu
 861.0,Syðri-Úlfsstaðir,Syðri-Úlfsstöðum
 861.0,Syðsta-Grund,Syðstu-Grund
@@ -124890,6 +124913,8 @@ POSTNR,HEITI_NF,HEITI_TGF
 871.0,Ytri-Sólheimar 5,Ytri-Sólheimum 5
 871.0,Álftagróf,Álftagróf
 871.0,Ás,Ási
+871.0,Ásbrekka,Ásbrekku
+871.0,Ásgarður,Ásgarði
 871.0,Ósland,Óslandi
 871.0,Þakgil,Þakgili
 871.0,Þórisholt,Þórisholti
