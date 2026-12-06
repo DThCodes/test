@@ -379,7 +379,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8716,810.0,Borgarheiði,Borgarheiði,2V
 8716,810.0,Borgarheiði,Borgarheiði,4V
 8716,810.0,Borgarheiði,Borgarheiði,6V
-8716,810.0,Borgarheiði,Borgarheiði,8H
 0000,113.0,Vínlandsleið,Vínlandsleið,2
 0000,113.0,Vínlandsleið,Vínlandsleið,6
 0000,113.0,Guðríðarstígur,Guðríðarstíg,2
@@ -7521,7 +7520,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 3609,311.0,Hvanneyrargata,Hvanneyrargötu,8
 3609,311.0,Hvanneyrargata,Hvanneyrargötu,8A
 8200,820.0,Túngata,Túngötu,39
-8716,810.0,Borgarheiði,Borgarheiði,8V
 8716,810.0,Borgarheiði,Borgarheiði,6H
 8716,810.0,Borgarheiði,Borgarheiði,4H
 1604,270.0,Litlikriki,Litlakrika,58
@@ -16733,7 +16731,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8614,851.0,Vöðlar,Vöðlum,
 8710,846.0,Smalaholt,Smalaholti,
 8614,851.0,Árbakki,Árbakka,
-8614,851.0,Austvaðsholt,Austvaðsholti,2
 6613,607.0,Skógar,Skógum,
 6000,600.0,Hindarlundur,Hindarlundi,12
 6000,600.0,Hindarlundur,Hindarlundi,14
@@ -16896,7 +16893,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 6400,621.0,Birkimelur,Birkimel,
 6515,604.0,Knútshús,,
 6515,604.0,Möllershús,Möllershúsi,
-6515,604.0,Péturshús,Péturshúsi,
 6515,604.0,Hjalteyri,Hjalteyri,
 1300,225.0,Víðiholt,Víðiholti,9
 1300,225.0,Víðiholt,Víðiholti,20
@@ -39661,9 +39657,8 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 6515,604.0,Ægisgarður,Ægisgarði,
 6515,604.0,Bjarnargarður,Bjarnargarði,
 6515,604.0,Brekkuhús,Brekkuhúsi,25
-6515,604.0,Hafnarsvæði,Hafnarsvæði,
 6515,604.0,Hjalteyri,Hjalteyri,
-6515,604.0,Verslunarlóðin,Verslunarlóðinni,
+6515,604.0,Verslunarlóðin,,
 6513,605.0,Ártröð,Ártröð,3
 6513,605.0,Brekkutröð,Brekkutröð,3
 0000,101.0,Bergstaðastræti,Bergstaðastræti,12a
@@ -40173,7 +40168,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8200,825.0,Eyrarbraut,Eyrarbraut,49
 8200,825.0,Eyrarbraut,Eyrarbraut,57
 8200,825.0,Hafnargata,Hafnargötu,1
-8200,825.0,Hafnargata,Hafnargötu,3
 8200,825.0,Hásteinsvegur,Hásteinsvegi,3
 4200,425.0,Drafnargata,Drafnargötu,14
 4200,425.0,Drafnargata,Drafnargötu,15
@@ -44576,7 +44570,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 3709,350.0,Nesvegur,Nesvegi,5
 3709,350.0,Nesvegur,Nesvegi,6
 3709,350.0,Nesvegur,Nesvegi,7
-3709,350.0,Nesvegur,Nesvegi,8
 3709,350.0,Nesvegur,Nesvegi,9
 3709,350.0,Nesvegur,Nesvegi,10
 3709,350.0,Nesvegur,Nesvegi,12
@@ -49687,7 +49680,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 3609,310.0,Vallarás,Vallarási,17
 3609,311.0,Tómasarhagi,Tómasarhaga,
 3609,310.0,Ánahlíð,Ánahlíð,12
-8716,810.0,Borgarheiði,Borgarheiði,10H
 0000,113.0,Vínlandsleið,Vínlandsleið,4
 0000,113.0,Vínlandsleið,Vínlandsleið,8
 2000,230.0,Birkiteigur,Birkiteigi,1
@@ -60404,7 +60396,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 1300,225.0,Tjarnarbrekka,Tjarnarbrekku,2
 6513,605.0,Skólatröð,Skólatröð,2
 6513,605.0,Skólatröð,Skólatröð,6
-6515,604.0,Verslunarlóðin,Verslunarlóðinni,
 6513,605.0,Espilundur,Espilundi,
 6513,605.0,Villingadalur,Villingadal,
 6513,605.0,Leyningur,Leyningi,
@@ -75864,7 +75855,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 3609,311.0,Vatnsendahlíð,Vatnsendahlíð,104a
 8200,820.0,Háeyrarvegur,Háeyrarvegi,7
 7300,735.0,Ystidalur,Ystadal,9B
-8716,810.0,Borgarheiði,Borgarheiði,10V
 8716,810.0,Borgarheiði,Borgarheiði,2H
 1604,270.0,Litlikriki,Litlakrika,56
 1604,270.0,Litlikriki,Litlakrika,60
@@ -76752,7 +76742,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8401,780.0,Hlíðartún,Hlíðartúni,35
 6400,621.0,Snorrabær,Snorrabæ,
 6515,604.0,Arnarnes,Arnarnesi,
-6515,604.0,Verslunarlóðin,Verslunarlóðinni,
 6515,604.0,Sigurðarhús,Sigurðarhúsi,
 6515,604.0,Templarinn,Templaranum,
 6515,604.0,Bræðraborg,Bræðraborg,
@@ -99944,7 +99933,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 6601,606.0,Vaðlabyggð,Vaðlabyggð,7
 8722,803.0,Merkurlaut,Merkurlaut,23
 6515,604.0,Liljulundur,Liljulundi,
-6515,604.0,Friðrikshús,Friðrikshúsi,
 6515,604.0,Ás,Ási,
 8721,806.0,Eskilundur,Eskilundi,3
 8721,806.0,Eskilundur,Eskilundi,13
@@ -100968,7 +100956,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 1000,203.0,Austurkór,Austurkór,85A
 7400,700.0,Miðás,Miðási,22O
 7400,700.0,Miðás,Miðási,22P
-6515,604.0,Hafnarsvæði,Hafnarsvæði,
 6513,605.0,Brekkutröð,Brekkutröð,1
 6513,605.0,Vallartröð,Vallartröð,3
 6513,605.0,Vallartröð,Vallartröð,2
@@ -102050,8 +102037,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 6513,605.0,Kaupangur,Kaupangi,
 6513,605.0,Króksstaðir,Króksstöðum,
 6515,604.0,Brekkuhús,Brekkuhúsi,2
-6515,604.0,Hafnarsvæði,Hafnarsvæði,
-6515,604.0,Verslunarlóðin,Verslunarlóðinni,
 6513,605.0,Vaglir,Vöglum,
 6513,605.0,Arnarhóll,Arnarhóli,
 6513,605.0,Bringa,Bringu,
@@ -110327,6 +110312,8 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8200,801.0,Stekkar,Stekkum,4
 8401,781.0,Sauðanes,Sauðanesi,2A
 0000,101.0,Spítalastígur,Spítalastíg,4C
+6000,600.0,Steindórshagi,Steindórshaga,12
+3811,371.0,Fellsendi,Fellsenda,
 1604,270.0,Fossatunga,Fossatungu,2
 1604,270.0,Fossatunga,Fossatungu,3
 1604,270.0,Fossatunga,Fossatungu,11
@@ -113577,7 +113564,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 5716,561.0,Glaumbæjarkirkja,Glaumbæjarkirkju,
 5716,561.0,Valagerði,Valagerði,
 5716,561.0,Víðimýri,Víðimýri,
-5716,561.0,Breið,Breið,
+5716,561.0,Breið,,
 5716,561.0,Daufá,Daufá,
 5716,561.0,Hamrahlíð,Hamrahlíð,
 5716,561.0,Kolgröf,Kolgröf,
@@ -114298,6 +114285,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 1604,270.0,Úr,Úr,
 6613,641.0,Hnjúkur,Hnjúki,1
 5613,540.0,Sunnubraut,Sunnubraut,14
+8200,800.0,Skógarland,Skógarlandi,13
 8721,806.0,Mosar,Mosum,16
 8721,806.0,Mosar,Mosum,18
 5508,531.0,Svalbarð,Svalbarði,1
@@ -114663,6 +114651,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8717,816.0,Mýrarsel,Mýrarseli,9E
 5716,550.0,Borgarteigur,Borgarteigi,7C
 5716,550.0,Borgarteigur,Borgarteigi,7F
+8613,861.0,Móbakki,Móbakka,3
 3609,311.0,Laufásland,Laufáslandi,
 6613,641.0,Lerkiholt,Lerkiholti,
 8710,846.0,Miðfell,Miðfelli,
@@ -115722,6 +115711,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 7300,750.0,Garðaholt,Garðaholti,5B
 8721,840.0,Herutún,Herutúni,3
 1400,221.0,Álhella,Álhellu,7B
+8717,815.0,Egilsbraut,Egilsbraut,7
 6000,603.0,Þursaholt,Þursaholti,1
 1400,221.0,Hádegisskarð,Hádegisskarði,20B
 1400,221.0,Drangsskarð,Drangsskarði,11B
@@ -117776,6 +117766,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 2506,190.0,Staðarborg,Staðarborg,15D
 2506,190.0,Staðarborg,Staðarborg,15E
 1000,200.0,Digranesheiði,Digranesheiði,41B
+8717,816.0,Hlíðarás,Hlíðarási,
 2000,230.0,Blikabraut,Blikabraut,3
 8200,800.0,Björk,Björk,
 8614,861.0,Ósabakkar,Ósabökkum,
@@ -118642,6 +118633,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 6000,600.0,Skógargata,Skógargötu,3
 1000,203.0,Stöðvarhvarf,Stöðvarhvarfi,8B
 0000,110.0,Eirhöfði,Eirhöfða,8
+8200,800.0,Skógarland,Skógarlandi,1
 8721,806.0,Brautarhóll,Brautarhóli,
 6515,604.0,Ásgerðarstaðir,Ásgerðarstöðum,
 8722,803.0,Heiðargerði,Heiðargerði,1
@@ -119322,6 +119314,8 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 7400,701.0,Merkjadalur,Merkjadali,8
 8613,861.0,Spóavellir,Spóavöllum,20
 8613,861.0,Spóavellir,Spóavöllum,10
+3000,300.0,Skógarlundur,Skógarlundi,38A
+3000,300.0,Skógarlundur,Skógarlundi,38C
 8721,806.0,Melur,Mel,
 8614,851.0,Ægisbrún,Ægisbrún,
 8000,900.0,Norðurgarður,Norðurgarði,
@@ -120013,7 +120007,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8721,840.0,Kotstún,Kotstúni,2
 8721,840.0,Kotstún,Kotstúni,4
 6515,604.0,Stórabrekka,Stórubrekku,
-6515,604.0,Landspilda,Landspilda,
 6613,641.0,Ófeigsstaðir,Ófeigsstöðum,
 8401,781.0,Breiðabólsstaður,Breiðabólsstað,
 1400,221.0,Straumhella,Straumhellu,9D
@@ -120054,6 +120047,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8613,861.0,Langanes,Langanesi,28
 8200,825.0,Hásteinsvegur,Hásteinsvegi,46
 8721,806.0,Sandskeið C-Gata,Sandskeið C-Götu,8
+6613,660.0,Garður,Garði,
 1000,200.0,Hlégerði,Hlégerði,9B
 8717,816.0,Hveradalir,Hveradölum,
 8717,816.0,Gilhagi,Gilhaga,
@@ -121761,7 +121755,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 0000,103.0,Neðstaleiti,Neðstaleiti,13A
 8716,810.0,Langahraun,Langahrauni,11D
 7502,691.0,Þverárstífla,Þverárstíflu,
-5716,561.0,Vallholt,vallholti,
 8721,806.0,Laugarvatnshellar,Laugarvatnshellum,
 2300,241.0,Sólvellir,Sólvöllum,
 5613,540.0,Ægisbraut,Ægisbraut,2
@@ -123544,6 +123537,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 2000,260.0,Brekadalur,Brekadal,68A
 0000,112.0,Jöfursbás,Jöfursbási,11A
 7400,701.0,Álfagata,Álfagötu,4A
+8717,816.0,Ytri-Grímslækur,Ytri-Grímslæk,
 2506,190.0,Sjávarborg,Sjávarborg,2A
 2506,190.0,Sjávarborg,Sjávarborg,4A
 2506,190.0,Sjávarborg,Sjávarborg,6A
@@ -123552,6 +123546,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 0000,112.0,Gufunesvegur,Gufunesvegi,21
 0000,112.0,Gufunesvegur,Gufunesvegi,19
 0000,103.0,Lágaleiti,Lágaleiti,7A
+3000,300.0,Skógarlundur,Skógarlundi,36C
 2000,260.0,Dvergadalur,Dvergadal,1
 2000,260.0,Álfadalur,Álfadal,14
 2000,260.0,Álfadalur,Álfadal,16
@@ -129159,6 +129154,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8719,805.0,Björk,Björk,3
 1400,221.0,Álhella,Álhellu,7C
 1400,221.0,Álhella,Álhellu,7F
+0000,102.0,Nauthólsvegur,Nauthólsvegi,83D
 0000,105.0,Austurhlíð,Austurhlíð,12
 0000,105.0,Austurhlíð,Austurhlíð,14
 6613,645.0,Stekkjarbrot,Stekkjarbroti,
@@ -131104,7 +131100,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 1400,221.0,Hlíðarþúfur,Hlíðarþúfum,400
 4502,380.0,Hellisbraut,Hellisbraut,40
 1000,201.0,Sunnusmári,Sunnusmára,
-6000,600.0,Steindórshagi,Steindórshaga,4
 8000,900.0,Kleifahraun,Kleifahrauni,5B
 8722,803.0,Hagaslóð,Hagaslóð,1
 8722,803.0,Hagaslóð,Hagaslóð,3
@@ -132947,7 +132942,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 6515,604.0,Hagaflöt,Hagaflöt,1D
 6515,604.0,Hagaflöt,Hagaflöt,1E
 6000,603.0,Lyngmói,Lyngmóa,21
-6601,606.0,Meðalheimur farsímamastur,Meðalheimi farsímamastri,
+6601,606.0,Meðalheimur,Meðalheimi,
 8401,780.0,Heppuvegur,Heppuvegi,1
 6613,607.0,Flekabarð,Flekabarði,
 6613,641.0,Vallholt,Vallholti,
@@ -133998,6 +133993,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8710,846.0,Loðmundartangi,Loðmundartanga,27
 1300,225.0,Hestamýri,Hestamýri,6B
 1300,225.0,Hestamýri,Hestamýri,5A
+0000,113.0,Gefjunarbrunnur,Gefjunarbrunni,7B
 8716,810.0,Dalahraun,Dalahrauni,1
 8716,810.0,Dalahraun,Dalahrauni,2
 8716,810.0,Dalahraun,Dalahrauni,9
@@ -134253,6 +134249,8 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8716,810.0,Árhólmar,Árhólmum,8L
 5716,566.0,Arnarhóll,Arnarhóli,
 5613,540.0,Fálkagerði,Fálkagerði,3
+8716,810.0,Borgarheiði,Borgarheiði,10V
+8716,810.0,Borgarheiði,Borgarheiði,10H
 8613,861.0,Fljótsdalur,Fljótsdal,1
 3811,371.0,Kiðey,Kiðey,
 3811,371.0,Rauðseyjar,Rauðseyjum,
@@ -134329,6 +134327,9 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8721,806.0,Engjagil,Engjagili,1
 8721,806.0,Skógarhlíð,Skógarhlíð,
 8200,820.0,Einarshöfn,Einarshöfn,
+8716,810.0,Borgarheiði,Borgarheiði,8V
+8716,810.0,Borgarheiði,Borgarheiði,8H
+8716,810.0,Borgarheiði,Borgarheiði,2H
 8200,800.0,Móstekkur,Móstekk,4C
 8716,810.0,Jarðhitaland,Jarðhitalandi,1
 8200,801.0,Baugsstaðir,Baugsstöðum,
@@ -135578,7 +135579,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8200,800.0,Gljúfurland,Gljúfurlandi,12
 0000,110.0,Sölvaból,Sölvabóli,4E
 8720,804.0,Búrfellsstöð tengivirki,Búrfellsstöð tengivirki,
-3716,341.0,Hrísar - Millispilda Hrísanes,,
 2510,250.0,Miðhúsavegur,Miðhúsavegi,3A
 1400,221.0,Álhella,Álhellu,26M
 1400,221.0,Álhella,Álhellu,26L
@@ -135964,6 +135964,8 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8200,800.0,Austurvegur,Austurvegi,69
 0000,105.0,Háteigsvegur,Háteigsvegi,33G
 0000,105.0,Háteigsvegur,Háteigsvegi,33H
+0000,102.0,Nauthólsvegur,Nauthólsvegi,87
+4901,524.0,Hótel Djúpavík,Hóteli Djúpavík,
 7300,735.0,Fremstabarð,Fremstabarði,2
 6100,671.0,Skógar,Skógum,1
 8722,803.0,Langholtshólmar,Langholtshólmum,
@@ -137526,6 +137528,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8717,816.0,Víkursandur,Víkursandi,8
 0000,101.0,Vesturgata,Vesturgötu,30A
 8722,803.0,Hvítárbyggð,Hvítárbyggð,8
+8717,816.0,Sögusteinn,Sögusteini,
 0000,110.0,Sölvaból,Sölvabóli,8E
 8720,804.0,Búrfellsstöð,Búrfellsstöð,
 8720,804.0,Búrfellsstöð,Búrfellsstöð,
@@ -137650,7 +137653,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8719,805.0,Hvítárbraut,Hvítárbraut,63
 8717,815.0,Óseyrarbraut,Óseyrarbraut,4
 0000,105.0,Borgartún,Borgartúni,53
-3609,320.0,Húsafell,Húsafelli,
 8200,800.0,Víkurmói,Víkurmóa,4D
 0000,110.0,Breiðhöfði,Breiðhöfða,13
 8710,845.0,Melakvísl,Melakvísl,2D
@@ -137761,6 +137763,8 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8720,804.0,Hlíð,Hlíð,
 7400,700.0,Lagarbraut,Lagarbraut,4D
 1400,221.0,Drangsskarð,Drangsskarði,9B
+8613,861.0,Móbakki,Móbakka,1
+8613,861.0,Móbakki,Móbakka,2
 6000,600.0,Geirþrúðarhagi,Geirþrúðarhaga,6A
 0000,113.0,Ólafsgeisli,Ólafsgeisla,4B
 7400,701.0,Krepputunga,Krepputungu,
@@ -139225,6 +139229,8 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 4502,381.0,Hádegisklettur,Hádegiskletti,
 8717,816.0,Leiti,Leiti,
 8613,861.0,Kirkjulækur,Kirkjulæk,2A
+3000,300.0,Skógarlundur,Skógarlundi,38D
+3000,300.0,Skógarlundur,Skógarlundi,38B
 8610,851.0,Hrútur,Hrúti,
 1300,225.0,Gásamýri,Gásamýri,3
 1300,225.0,Gásamýri,Gásamýri,5
@@ -139478,6 +139484,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 6601,606.0,Bakkatún 33,Bakkatúni 33,
 6601,606.0,Bakkatún 35,Bakkatúni 35,
 6601,606.0,Bakkatún 36,Bakkatúni 36,
+5716,561.0,Vallholt,vallholti,2
 7400,701.0,Úlfsstaðaholt,Úlfsstaðaholti,10
 0000,162.0,Járnslétta,Járnsléttu,6
 0000,162.0,Járnslétta,Járnsléttu,6
@@ -139525,7 +139532,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8722,803.0,Fákahraun,Fákahrauni,5
 8722,803.0,Fákahraun,Fákahrauni,6
 0000,162.0,Járnslétta,Járnsléttu,8
-8401,781.0,Neðsti Hóll,Neðsta Hól,
+8401,781.0,Neðstihóll,Neðstahóli,
 7300,741.0,Móakot,Móakoti,
 2510,245.0,Bæjarsker,Bæjarskeri,12
 8719,805.0,Öldusteinstún,Öldusteinstúni,10
@@ -139562,7 +139569,6 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 7400,700.0,Selás,Selási,13B
 5716,551.0,Hólar,Hólum,
 8717,815.0,Norðurbakki,Norðurbakka,7
-7300,735.0,Túngata,Túngötu,11B
 6000,600.0,Aðalstræti,Aðalstræti,8A
 0000,105.0,Guðrúnartún,Guðrúnartúni,5X
 5613,541.0,Sólbrekka,Sólbrekku,
@@ -139680,6 +139686,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 1400,221.0,Stálhella,Stálhellu,4B
 1300,210.0,Vorbraut,Vorbraut,10
 6613,660.0,Vagnbrekka,Vagnbrekku,2
+6100,671.0,Brekka,Brekku,
 1400,221.0,Stekkjarberg,Stekkjarbergi,9A
 8614,851.0,Eystri-Kirkjubær,Eystri-Kirkjubæ,2
 8614,851.0,Eystri-Kirkjubær,Eystri-Kirkjubæ,3
@@ -139788,6 +139795,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 1400,220.0,Suðurgarður,Suðurgarði,2
 5716,551.0,Sjávarborg I,Sjávarborg I,
 5716,550.0,Borgarteigur,Borgarteigi,7D
+3000,300.0,Skógarlundur,Skógarlundi,36A
 3714,356.0,Neðri Spottar 2,Neðri Spottum 2,
 3000,300.0,Sementsbraut,Sementsbraut,8
 6601,606.0,Lækjartún 4,Lækjartúni 4,
@@ -139834,6 +139842,7 @@ SVFNR,POSTNR,HEITI_NF,HEITI_TGF,HUSMERKING
 8717,816.0,Grásteinn,Grásteini,
 6513,605.0,Hólmatröð,Hólmatröð,12C
 1400,221.0,Hádegisskarð,Hádegisskarði,15D
+3000,300.0,Skógarlundur,Skógarlundi,36B
 0000,112.0,Bæjarflöt,Bæjarflöt,19H
 0000,112.0,Bæjarflöt,Bæjarflöt,19M
 5613,541.0,Eldjárnsstaðir,Eldjárnsstöðum,2
